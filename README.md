@@ -39,8 +39,8 @@ A modern event booking platform built with MERN stack (MongoDB, Express.js, Reac
 ## 🧪 **Testing Credentials**
 
 ### **✅ Admin Panel Testing:**
-- **Email**: `missaastha11@gmail.com`
-- **Password**: `Aastha@123`
+- **Email**: `testing123@yopmail.com`
+- **Password**: `testing123`
 - **Role**: Admin
 - **Access**: Admin Dashboard, User Management, Event Management
 
